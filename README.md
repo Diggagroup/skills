@@ -2,7 +2,7 @@
 
 Opinionated skills for AI coding agents to create stunning diagrams and visualizations directly in Markdown. These skills extend agent capabilities across diagram generation, data visualization, and technical documentation.
 
-**14 skills** covering 5 rendering engines — from software modeling to enterprise architecture, data analytics, and editorial-quality content cards.
+**15 skills** covering 5 rendering engines — from software modeling to enterprise architecture, floor plans, data analytics, and editorial-quality content cards.
 
 Skills follow the [Agent Skills](https://agentskills.io/) format.
 
@@ -59,6 +59,7 @@ These skills generate HTML/CSS directly embedded in Markdown (no code fence):
 |----------|-------|-----------|-------------|----------|
 | 🏛️ Layered Architecture | [architecture](architecture/SKILL.md) | 13 layouts × 12 styles | Color-coded layer diagrams with grid-based component layout | System layers, microservices, enterprise apps |
 | 🃏 Info Cards | [infocard](infocard/SKILL.md) | 13 layouts × 14 styles | Editorial-style information cards with magazine-quality typography | Knowledge summaries, data highlights, event announcements |
+| 🏠 Floor Plans | [floorplan](floorplan/SKILL.md) | 2 styles + example plans | Schematic 2D floor plans with color-coded rooms, doors, windows, and dimensions | House plans, apartment layouts, cabin/shack designs |
 
 ### PlantUML-Based Skills
 
@@ -107,6 +108,9 @@ These skills use PlantUML as the diagram engine, with domain-specific mxgraph st
 | System layers (User→App→Data→Infra) | `architecture` | Color-coded HTML/CSS layer templates |
 | Microservices architecture | `architecture` | Grid-based component layout |
 | Enterprise architecture (ArchiMate) | `archimate` | ArchiMate layered modeling notation |
+| **Physical / Building Design** | | |
+| House / floor plan layout | `floorplan` | Room-level 2D schematic with doors, windows, dimensions |
+| Apartment / cabin layout | `floorplan` | Color-coded rooms scaled to real footprint |
 | **Network & Cloud** | | |
 | Network topology (LAN/WAN) | `network` | Cisco/Citrix/industry device icons |
 | AWS architecture | `cloud` | AWS stdlib icons |
@@ -142,7 +146,7 @@ skills/
 │   ├── examples/       # Example diagrams (PlantUML-based skills)
 │   ├── references/     # Syntax specs and examples (canvas, vega, infographic)
 │   ├── layouts/        # Layout templates (architecture, infocard)
-│   └── styles/         # Color style templates (architecture, infocard)
+│   └── styles/         # Color style templates (architecture, infocard, floorplan)
 └── README.md           # This file
 ```
 
@@ -170,6 +174,7 @@ flowchart TD
     
     htmlcss --> architecture["🏛️ architecture<br/><small>12 styles × 13 layouts</small>"]
     htmlcss --> infocard["🃏 infocard<br/><small>14 styles × 13 layouts</small>"]
+    htmlcss --> floorplan["🏠 floorplan<br/><small>2 styles × example plans</small>"]
 ```
 
 ### SKILL.md Format
@@ -212,6 +217,7 @@ When the agent receives a request involving diagrams or visualizations:
 | Mindmap | ` ```plantuml ` / ` ```puml ` | SVG |
 | Architecture | (no fence, raw HTML) | HTML |
 | Infocard | (no fence, raw HTML) | HTML |
+| Floorplan | (no fence, raw HTML) | HTML |
 
 ---
 
