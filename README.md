@@ -2,7 +2,7 @@
 
 Opinionated skills for AI coding agents to create stunning diagrams and visualizations directly in Markdown. These skills extend agent capabilities across diagram generation, data visualization, and technical documentation.
 
-**14 skills** covering 5 rendering engines — from software modeling to enterprise architecture, data analytics, and editorial-quality content cards.
+**15 skills** — 14 covering 5 diagram/visualization rendering engines, plus a text-based productivity skill — from software modeling to enterprise architecture, data analytics, editorial-quality content cards, and conversation compaction.
 
 Skills follow the [Agent Skills](https://agentskills.io/) format.
 
@@ -75,6 +75,14 @@ These skills use PlantUML as the diagram engine, with domain-specific mxgraph st
 | 📊 Data Analytics | [data-analytics](data-analytics/SKILL.md) | Data pipeline and analytics workflow diagrams | ETL/ELT pipelines, data warehouses, ML workflows |
 | 📡 IoT | [iot](iot/SKILL.md) | IoT device, sensor, and edge computing diagrams | Smart home/factory, fleet management, digital twins |
 | 🧠 Mind Map | [mindmap](mindmap/SKILL.md) | Native PlantUML mind map syntax with directional branches and rich text | Brainstorming trees, study outlines, decision maps |
+
+### Productivity Skills
+
+These skills work on plain text rather than rendering a diagram — no code fence involved.
+
+| Category | Skill | Description | Best For |
+|----------|-------|-------------|----------|
+| 📝 Conversation Compactor | [conversation-compactor](conversation-compactor/SKILL.md) | Compact a long conversation or transcript into a dense summary that preserves decisions, facts, action items, and technical state | Long chat threads, meeting transcripts, agent session logs, handoff summaries |
 
 ### Skill Selection Guide
 
